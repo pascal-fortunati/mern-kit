@@ -24,8 +24,10 @@ if (process.env.NODE_ENV !== 'production') {
 
 // Routes
 app.get('/', (req, res) => {
-    res.json({ message: 'Starter Kit API (ES Modules)', status: 'online' });
+    res.json({ message: 'MERN Starter Kit (ES Modules)', status: 'En ligne' });
 });
+
+// Auth routes
 app.use('/api/auth', authRoutes);
 
 // 404
