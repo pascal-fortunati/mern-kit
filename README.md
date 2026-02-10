@@ -22,11 +22,13 @@ Ce starter kit comprend :
 
 ### Frontend
 - ✅ Interface moderne et responsive
+- ✅ Système de thème light/dark avec DaisyUI V5
 - ✅ Authentification (inscription, connexion, déconnexion)
 - ✅ Routes protégées avec redirection
 - ✅ Gestion d'état avec Context API
 - ✅ Validation des formulaires
 - ✅ Gestion des erreurs
+- ✅ Icônes Material UI
 - ✅ Configuration Vite pour un développement rapide
 
 ## 🛠️ Technologies
@@ -43,6 +45,9 @@ Ce starter kit comprend :
 - React 18
 - React Router 6
 - Vite 5
+- Tailwind CSS v4
+- DaisyUI v5
+- Material UI Icons (@mui/icons-material)
 
 ## 📋 Prérequis
 
@@ -185,6 +190,10 @@ mern-kit/
   - Header: `Authorization: Bearer <token>`
 
 ## 🎨 Personnalisation
+
+### Thèmes
+
+L'application supporte les thèmes light et dark grâce à DaisyUI V5. Utilisez le toggle dans la navbar pour basculer entre les thèmes. Le choix est sauvegardé en localStorage.
 
 ### Ajout de nouvelles routes backend
 
