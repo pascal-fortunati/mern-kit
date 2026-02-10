@@ -1,0 +1,16 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dépendances
+/backend/node_modules
+/frontend/node_modules
+
+# Build
+/backend/dist
+/frontend/build
+
+# Environnement
+/backend/.env
+/frontend/.env
